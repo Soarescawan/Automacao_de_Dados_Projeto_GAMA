@@ -1,0 +1,33 @@
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Dados (mantém a pasta, ignora o conteúdo)
+data/*
+!data/.gitkeep
+
+# Exportações geradas pelo programa
+exports/
+
+# Bytecode e cache do Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Distribuição / empacotamento
+build/
+dist/
+*.egg-info/
+
+# Ambientes e variáveis sensíveis
+.env
+
+# Editores / IDEs
+.vscode/
+.idea/
+
+# Testes e cobertura
+.pytest_cache/
+.coverage
+htmlcov/
